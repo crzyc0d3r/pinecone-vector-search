@@ -11,15 +11,9 @@ Two backends serve different purposes:
 
 The local backend demonstrates the mechanics using lexical overlap. It performs no neural inference, has no synonym understanding, and is not a Pinecone emulator or an approximate nearest-neighbor benchmark. Out-of-vocabulary queries fail clearly. The live backend computes real neural embeddings and sends vectors plus the example text to Pinecone.
 
-```mermaid
-flowchart TD
-    A["Example text and query"] --> B["Lexical or neural encoder"]
-    B --> C["Vectors and metadata"]
-    C --> D["Local exact store or Pinecone index"]
-    D --> E["Ranked and filtered matches"]
-```
+![Pinecone Vector Search workflow from Example text and query to Ranked and filtered matches](docs/architecture.svg)
 
-## CODE MAP
+## Code map
 
 | File | Responsibility and connections |
 | --- | --- |
