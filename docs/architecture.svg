@@ -1,39 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346" height="588" viewBox="0 0 346 588" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="580" height="795" viewBox="0 0 580 795" role="img" aria-labelledby="title description">
   <title id="title">Pinecone Vector Search workflow from Example text and query to Ranked and filtered matches</title>
   <desc id="description">Example text and query → Lexical or neural encoder. Lexical or neural encoder → Vectors and metadata. Vectors and metadata → Local exact store or Pinecone index. Local exact store or Pinecone index → Ranked and filtered matches.</desc>
   <style>
-    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
-    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
-    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
-    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
-    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
-    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
-    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
-    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
-    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
-    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
-    @media(prefers-color-scheme:dark){
-      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
-      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
-    }
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #213a5b; }
   </style>
-  <defs>
-    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
-    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
-    <g id="i-filter" class="glyph"><path d="M4 7h40L29 25v13l-10 5V25ZM12 16h24"/></g>
-    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
-    <g id="i-search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
-  </defs>
-  <rect x="1" y="1" width="344" height="586" rx="22" class="page"/>
-  <g transform="translate(26 26)">
-    <g class="gray"><path d="M147,68.3 C147,77.85 147,88.45 147,98.67" class="edge-bg"/><path d="M147,68.3 C147,77.85 147,88.45 147,98.67" class="edge"/><polygon class="arrow" points="150.6,98.48 147,108.78 143.39,98.48"/></g>
-    <g class="gray"><path d="M147,181.3 C147,190.85 147,201.45 147,211.67" class="edge-bg"/><path d="M147,181.3 C147,190.85 147,201.45 147,211.67" class="edge"/><polygon class="arrow" points="150.6,211.48 147,221.78 143.39,211.48"/></g>
-    <g class="gray"><path d="M147,294.26 C147,303.73 147,314.27 147,324.55" class="edge-bg"/><path d="M147,294.26 C147,303.73 147,314.27 147,324.55" class="edge"/><polygon class="arrow" points="150.6,324.53 147,334.83 143.39,324.53"/></g>
-    <g class="gray"><path d="M147,415.32 C147,424.96 147,435.5 147,445.71" class="edge-bg"/><path d="M147,415.32 C147,424.96 147,435.5 147,445.71" class="edge"/><polygon class="arrow" points="150.6,445.57 147,455.87 143.39,445.57"/></g>
-    <g class="ink"><rect class="node" x="6.5" y="0" width="281" height="68" rx="14"/><circle class="well" cx="37.5" cy="34" r="20"/><use xlink:href="#i-search" transform="translate(24.3,20.8) scale(.55)"/><text x="168" y="40" class="main">Example text and query</text></g>
-    <g class="violet"><rect class="node" x="0" y="113" width="294" height="68" rx="14"/><circle class="well" cx="31" cy="147" r="20"/><use xlink:href="#i-chip" transform="translate(17.8,133.8) scale(.55)"/><text x="168" y="153" class="main">Lexical or neural encoder</text></g>
-    <g class="green"><rect class="node" x="13.5" y="226" width="267" height="68" rx="14"/><circle class="well" cx="44.5" cy="260" r="20"/><use xlink:href="#i-grid" transform="translate(31.3,246.8) scale(.55)"/><text x="168" y="266" class="main">Vectors and metadata</text></g>
-    <g class="green"><rect class="node" x="24.5" y="339" width="245" height="76" rx="14"/><circle class="well" cx="55.5" cy="377" r="20"/><use xlink:href="#i-db" transform="translate(42.3,363.8) scale(.55)"/><text x="168" y="371.5" class="main">Local exact store or</text><text x="168" y="394.5" class="main">Pinecone index</text></g>
-    <g class="ink"><rect class="node" x="24" y="460" width="246" height="76" rx="14"/><circle class="well" cx="55" cy="498" r="20"/><use xlink:href="#i-filter" transform="translate(41.8,484.8) scale(.55)"/><text x="168" y="492.5" class="main">Ranked and filtered</text><text x="168" y="515.5" class="main">matches</text></g>
+  <rect x="1" y="1" width="578" height="793" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+    <g transform="translate(31 29)">
+  <g color="#57e0cb"><path d="M258.72,74.45 C258.72,84.86 258.72,96.41 258.72,107.55" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M258.72,74.45 C258.72,84.86 258.72,96.41 258.72,107.55"/><polygon points="265.06,107.34 258.72,118.57 252.37,107.34" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M258.72,273.62 C258.72,284.03 258.72,295.58 258.72,306.72" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M258.72,273.62 C258.72,284.03 258.72,295.58 258.72,306.72"/><polygon points="265.06,306.51 258.72,317.74 252.37,306.51" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#8eb5ff"><path d="M258.72,396.74 C258.72,407.07 258.72,418.55 258.72,429.76" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M258.72,396.74 C258.72,407.07 258.72,418.55 258.72,429.76"/><polygon points="265.06,429.74 258.72,440.96 252.37,429.74" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#8eb5ff"><path d="M258.72,604.7 C258.72,615.21 258.72,626.7 258.72,637.82" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M258.72,604.7 C258.72,615.21 258.72,626.7 258.72,637.82"/><polygon points="265.06,637.67 258.72,648.9 252.37,637.67" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#dae8fa"><rect x="11.44" y="0" width="494.56" height="74.12" rx="37.06" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(29.94 21.56) scale(0.775)" stroke="#12b69e" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="277.72" y="44.65" class="inverse" font-size="23">Example text and query</text></g>
+  <g color="#57e0cb"><text x="258.72" y="165.31" class="hero" font-size="26">Lexical or neural encoder</text><g transform="translate(147.72 193.29) scale(0.9250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="83" y="5" width="74" height="70" rx="10" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><rect x="96" y="17" width="48" height="46" rx="6" fill="currentColor" fill-opacity=".1"/><path d="M31 19H83M157 19h52" stroke-opacity=".45"/><circle cx="31" cy="19" r="4" fill="currentColor" stroke="none"/><circle cx="209" cy="19" r="4" fill="currentColor" stroke="none"/><path d="M51 33H83M157 33h32" stroke-opacity=".45"/><circle cx="51" cy="33" r="4" fill="currentColor" stroke="none"/><circle cx="189" cy="33" r="4" fill="currentColor" stroke="none"/><path d="M31 47H83M157 47h52" stroke-opacity=".45"/><circle cx="31" cy="47" r="4" fill="currentColor" stroke="none"/><circle cx="209" cy="47" r="4" fill="currentColor" stroke="none"/><path d="M51 61H83M157 61h32" stroke-opacity=".45"/><circle cx="51" cy="61" r="4" fill="currentColor" stroke="none"/><circle cx="189" cy="61" r="4" fill="currentColor" stroke="none"/><path d="M104 43h9l6-15 6 24 6-12h6" stroke-width="2.5"/></g></g></g>
+  <g color="#57e0cb"><rect x="23.76" y="322.34" width="469.92" height="74.12" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="258.72" y="366.66" class="main" font-size="22">Vectors and metadata</text></g>
+  <g color="#8eb5ff"><text x="258.72" y="476.76" class="hero" font-size="26">Local exact store or Pinecone</text><text x="258.72" y="507.26" class="hero" font-size="26">index</text><g transform="translate(147.72 524.35) scale(0.9250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18v43c0 17 60 17 60 0V18M11 31c0 16 60 16 60 0M11 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="41" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M23 55h4" stroke-width="3" opacity="0.9"/><path d="M90 18v43c0 17 60 17 60 0V18M90 31c0 16 60 16 60 0M90 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="120" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M102 55h4" stroke-width="3" opacity="0.9"/><path d="M169 18v43c0 17 60 17 60 0V18M169 31c0 16 60 16 60 0M169 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="199" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M181 55h4" stroke-width="3" opacity="0.9"/></g></g></g>
+  <g color="#dae8fa"><rect x="42.24" y="653.4" width="432.96" height="82.84" rx="41.42" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(60.74 679.32) scale(0.775)" stroke="#3e71bf" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="277.72" y="702.41" class="inverse" font-size="23">Ranked and filtered matches</text></g>
   </g>
 </svg>
